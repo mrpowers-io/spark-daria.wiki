@@ -1,5 +1,3 @@
-# SQL Functions
-
 [Spark provides a variety of SQL functions](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.sql.functions$) and this library augments the built-in functions.
 
 ## Typical Functions
