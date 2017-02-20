@@ -4,7 +4,7 @@ SQL transformations take a DataFrame as an argument and return a DataFrame. They
 
 ## toSnakeCase()
 
-The `toSnakeCase` method converts all the column names to snake\case.
+The `toSnakeCase` method converts all the column names to snake\_case.
 
 ```scala
 import com.github.mrpowers.spark.daria.sql.transformations._
