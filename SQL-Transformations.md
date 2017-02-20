@@ -1,5 +1,3 @@
-# SQL Transformations
-
 SQL transformations take a DataFrame as an argument and return a DataFrame. They are suitable arguments for the `Dataset#transform` method.
 
 ## toSnakeCase()
