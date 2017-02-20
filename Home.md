@@ -1,3 +1,7 @@
-Welcome to the spark-daria wiki!
-
 This wiki will document the functions and transformations provided by the spark-daria library.
+
+**Project Main Modules:**
+
+* [SQL Functions](https://github.com/MrPowers/spark-daria/wiki/SQL-Functions): Documents custom SQL functions.
+
+* [SQL Transformations](https://github.com/MrPowers/spark-daria/wiki/SQL-Transformations): Documents custom SQL transformations.
