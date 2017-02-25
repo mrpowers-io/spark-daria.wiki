@@ -23,6 +23,9 @@ val actualDf = wordsDf.withColumn(
 )
 
 actualDf.show()
+```
+
+```
 +----------+------------+
 |      word|cleaned_word|
 +----------+------------+
@@ -60,6 +63,9 @@ val actualDf = hobbiesDf.withColumn(
 )
 
 actualDf.show()
+```
+
+```
 +-----+-------+
 | word|    fun|
 +-----+-------+
@@ -91,6 +97,9 @@ val actualDf = wordsDf.withColumn(
 )
 
 actualDf.show()
+```
+
+```
 +----------+------------+
 |      word|cleaned_word|
 +----------+------------+
