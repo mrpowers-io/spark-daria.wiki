@@ -91,4 +91,4 @@ validateAbsenceOfColumns(sourceDF, prohibitedColNames)
 
 This is the error message:
 
-> 
+> com.github.mrpowers.spark.daria.sql.ProhibitedDataFrameColumnsException: The [team, sport] columns are not allowed to be included in the DataFrame with the following columns [team, sport]
